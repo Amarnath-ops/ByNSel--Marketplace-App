@@ -19,11 +19,11 @@ const Header = () => {
                             to="/cart"
                             className="flex ms-5 gap-2 items-center justify-center  p-2 text-sm rounded-[10px]"
                         >
-                            <img src="src\assets\shopping-bag (9).svg" alt="" className="w-5" />
+                            <img src="./assets/shopping-bag (9).svg" alt="" className="w-5" />
                             <p>{isLogin?numOfItem:""}</p>
                         </Link>
                         <Link to="/myproducts" className="flex ms-5 gap-2 items-center  p-2 rounded-[10px]">
-                            <img src="src\assets\box.svg" alt="" className="w-5 h-5" />
+                            <img src="./assets/box.svg" alt="" className="w-5 h-5" />
                             <p>My Products</p>
                         </Link>
                     </div>
@@ -32,7 +32,7 @@ const Header = () => {
                     </Link>
                     <div className="flex">
                         <Link to="/sell" className="flex me-5 gap-2 items-center  p-2 text-sm rounded-[10px]">
-                            <img src="src\assets\tag.svg" alt="" className="w-5 h-5" />
+                            <img src="./assets/tag.svg" alt="" className="w-5 h-5" />
                             <p>Sell</p>
                         </Link>
                         {!currentUser ? (
